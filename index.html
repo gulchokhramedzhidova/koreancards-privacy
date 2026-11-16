@@ -1,70 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>KoreanCards — Privacy Policy / Политика конфиденциальности</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hana — Privacy Policy</title>
 <style>
-body { font-family: -apple-system, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; color: #333; }
-h1 { color: #7C3AED; }
-h2 { color: #555; margin-top: 30px; }
-.lang-switch { margin-bottom: 30px; }
-.lang-switch button { padding: 8px 20px; margin-right: 10px; border: 2px solid #7C3AED; border-radius: 20px; background: white; color: #7C3AED; cursor: pointer; font-size: 16px; }
-.lang-switch button.active { background: #7C3AED; color: white; }
-#ru { display: none; }
+  :root { --bg:#fff; --fg:#1d1d1f; --muted:#6e6e73; --accent:#7b5cff; --line:#e5e5ea; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#f2f2f7; --muted:#a1a1a6; --accent:#a58bff; --line:#2c2c2e; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  nav { display:flex; gap:12px; margin-bottom:24px; flex-wrap:wrap; }
+  nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:20px; margin:28px 0 8px; }
+  section.lang { border-top:1px solid var(--line); padding-top:24px; margin-top:32px; }
+  section.lang:first-of-type { border-top:0; margin-top:0; padding-top:0; }
+  .muted { color:var(--muted); }
+  a { color:var(--accent); }
+  ul { padding-left:20px; }
 </style>
 </head>
 <body>
-<div class="lang-switch">
-  <button class="active" onclick="show('en')">English</button>
-  <button onclick="show('ru')">Русский</button>
-</div>
+<main>
+<nav><a href="#en">English</a><a href="#ru">Русский</a><a href="#es">Español</a></nav>
 
-<div id="en">
-<h1>Privacy Policy — KoreanCards</h1>
-<p><em>Last updated: February 28, 2026</em></p>
-<h2>1. General</h2>
-<p>KoreanCards ("App") is developed by KoreanCards Team. This Privacy Policy explains what data the App collects and how it is used.</p>
-<h2>2. Data We Collect</h2>
-<p>The App may collect: email address and name upon registration, learning progress (studied words, statistics, streak), voice recordings for pronunciation practice (stored locally on your device only), notification reminder time (stored locally).</p>
-<h2>3. How We Use Your Data</h2>
-<p>Data is used solely to provide app functionality and personalise your learning experience. We do not sell or share your data with third parties.</p>
-<h2>4. Data Storage</h2>
-<p>All data is stored locally on your device. When you delete your account, all data is permanently deleted.</p>
-<h2>5. Permissions</h2>
-<p>The App requests microphone access to record your pronunciation and notification permission for daily reminders. Both permissions are optional.</p>
-<h2>6. Children</h2>
-<p>The App is not intended for children under 13 and does not knowingly collect data from children.</p>
-<h2>7. Contact</h2>
-<p>For privacy questions: gulchokhramedzhidova@gmail.com</p>
-</div>
+<!-- ============================ ENGLISH ============================ -->
+<section class="lang" id="en" lang="en">
+<h1>Hana — Privacy Policy</h1>
+<p class="muted">Last updated: 15 November 2026. Applies to the Hana app (formerly KoreanCards) for iPhone.</p>
 
-<div id="ru">
-<h1>Политика конфиденциальности — KoreanCards</h1>
-<p><em>Последнее обновление: 28 февраля 2026 года</em></p>
-<h2>1. Общие положения</h2>
-<p>KoreanCards разработано KoreanCards Team. Настоящая политика описывает какие данные собирает приложение и как они используются.</p>
-<h2>2. Какие данные мы собираем</h2>
-<p>Email и имя при регистрации, прогресс обучения, аудиозаписи произношения (хранятся только на устройстве), время напоминаний.</p>
-<h2>3. Как мы используем данные</h2>
-<p>Данные используются исключительно для работы приложения. Мы не продаём и не передаём данные третьим лицам.</p>
-<h2>4. Хранение данных</h2>
-<p>Данные хранятся локально на вашем устройстве. При удалении аккаунта все данные удаляются безвозвратно.</p>
-<h2>5. Разрешения</h2>
-<p>Приложение запрашивает доступ к микрофону для записи произношения и разрешение на уведомления для напоминаний. Оба разрешения опциональны.</p>
-<h2>6. Дети</h2>
-<p>Приложение не предназначено для детей младше 13 лет.</p>
-<h2>7. Контакт</h2>
-<p>По вопросам: gulchokhramedzhidova@gmail.com</p>
-</div>
+<h2>Who we are</h2>
+<p>Hana is developed by an independent developer based in Cyprus, shown as the seller on the App Store page. The developer is the data controller for the data described below. Contact: <a href="mailto:gulchokhramedzhidova@gmail.com">gulchokhramedzhidova@gmail.com</a>.</p>
 
-<script>
-function show(lang) {
-  document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
-  document.getElementById('ru').style.display = lang === 'ru' ? 'block' : 'none';
-  document.querySelectorAll('.lang-switch button').forEach((b, i) => {
-    b.classList.toggle('active', (i === 0 && lang === 'en') || (i === 1 && lang === 'ru'));
-  });
-}
-</script>
+<h2>What we collect and why</h2>
+<ul>
+<li><b>Account.</b> Your email address and name, and the sign-in method you choose (email, Sign in with Apple or Google). Used to create your account and keep your progress across devices. Handled by Firebase Authentication (Google).</li>
+<li><b>Learning progress.</b> Words studied, review schedule, test results, XP, streaks, daily goal and settings. Stored on your device and synced to Cloud Firestore (Google) under your account.</li>
+<li><b>AI tutor conversations.</b> When you talk to the AI tutor, the text of your replies, the chosen scene and the list of words you are practising are sent to Google Gemini through Firebase AI Logic to generate the tutor's answers. Your name and email are not sent. We do not store conversations on our servers. Google processes this data on our behalf under its terms for paid services, which do not allow it to be used to train Google's models.</li>
+<li><b>Microphone and speech.</b> Microphone access is optional. Pronunciation recordings in the reading lessons stay on your device. Voice answers to the AI tutor are turned into text by Apple's speech recognition, on the device where the iPhone supports it; otherwise Apple processes the audio under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Only the resulting text reaches the tutor.</li>
+<li><b>Analytics, crash reports and performance (only with your consent).</b> If you agree on first launch, Firebase Analytics, Crashlytics and Performance Monitoring (Google) collect app usage events (for example, which screens and lessons you open), device model, iOS and app version, crash logs and a pseudonymous app instance ID. Nothing is collected if you decline, and you can withdraw consent at any time in Profile.</li>
+<li><b>Purchases.</b> Payments for Hana Pro are handled entirely by Apple. We never see your payment details; we receive only the subscription status and a transaction ID. If you consented to analytics, purchase events are recorded there too.</li>
+<li><b>App integrity.</b> Firebase App Check with Apple App Attest confirms that requests come from a genuine copy of the app, to protect the service from abuse. It does not identify you.</li>
+<li><b>On-device only.</b> Study reminders are scheduled locally by your iPhone, with no push server. The counter of free AI conversations is kept in your device's Keychain so that reinstalling the app does not reset it.</li>
+</ul>
+
+<h2>Legal bases (GDPR)</h2>
+<ul>
+<li>Performance of our contract with you: account, progress sync, AI tutor, subscription.</li>
+<li>Your consent: analytics, crash reports and performance data.</li>
+<li>Legitimate interests: security, abuse prevention and fair use of free AI conversations.</li>
+</ul>
+
+<h2>Who processes the data</h2>
+<p>Google (Firebase and Gemini) and Apple act as our service providers. Google may process data outside the European Economic Area; such transfers are protected by the European Commission's Standard Contractual Clauses. We do not sell your data, show ads or track you across other companies' apps and websites.</p>
+
+<h2>How long we keep it</h2>
+<ul>
+<li>Account and progress: until you delete your account.</li>
+<li>Analytics data: up to 14 months. Crash reports: up to 90 days.</li>
+<li>AI tutor messages: not stored by us; Google may keep them briefly to detect abuse, as its terms allow.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>You can access, correct, export or delete your data, object to processing and withdraw consent. Delete your account and all its data in the app: <b>Profile → Delete account</b>. For anything else, email us. You may also complain to the Commissioner for Personal Data Protection in Cyprus or to the authority in your country.</p>
+
+<h2>Children</h2>
+<p>Hana is not directed at children under 13, and we do not knowingly collect their data. If you believe a child has given us data, contact us and we will delete it.</p>
+
+<h2>Changes</h2>
+<p>We will update this page when the app's data practices change and show the new date at the top.</p>
+</section>
+
+<!-- ============================ RUSSIAN ============================ -->
+<section class="lang" id="ru" lang="ru">
+<h1>Hana — Политика конфиденциальности</h1>
+<p class="muted">Обновлено 15 ноября 2026 года. Относится к приложению Hana (ранее KoreanCards) для iPhone.</p>
+
+<h2>Кто мы</h2>
+<p>Hana разрабатывает независимый разработчик с Кипра, указанный продавцом на странице App Store. Он является контролёром данных, описанных ниже. Связь: <a href="mailto:gulchokhramedzhidova@gmail.com">gulchokhramedzhidova@gmail.com</a>.</p>
+
+<h2>Какие данные мы собираем и зачем</h2>
+<ul>
+<li><b>Аккаунт.</b> Ваш email и имя, а также выбранный способ входа (email, «Вход с Apple» или Google). Нужны, чтобы создать аккаунт и сохранять прогресс на разных устройствах. Обрабатываются Firebase Authentication (Google).</li>
+<li><b>Прогресс обучения.</b> Изученные слова, график повторений, результаты тестов, XP, серия занятий, дневная цель и настройки. Хранятся на устройстве и синхронизируются с Cloud Firestore (Google) в вашем аккаунте.</li>
+<li><b>Разговоры с ИИ-репетитором.</b> Когда вы разговариваете с репетитором, текст ваших реплик, выбранная ситуация и список слов, которые вы отрабатываете, передаются в Google Gemini через Firebase AI Logic, чтобы получить ответ репетитора. Ваши имя и email не передаются. Мы не храним разговоры на своих серверах. Google обрабатывает эти данные по нашему поручению на условиях платных сервисов, которые запрещают использовать их для обучения моделей Google.</li>
+<li><b>Микрофон и речь.</b> Доступ к микрофону необязателен. Записи произношения в уроках чтения остаются на устройстве. Голосовые ответы репетитору превращаются в текст системой распознавания речи Apple — на самом iPhone, если он это поддерживает; иначе звук обрабатывает Apple согласно <a href="https://www.apple.com/legal/privacy/">политике конфиденциальности Apple</a>. Репетитору уходит только получившийся текст.</li>
+<li><b>Аналитика, отчёты о сбоях и производительность (только с вашего согласия).</b> Если вы согласились при первом запуске, Firebase Analytics, Crashlytics и Performance Monitoring (Google) собирают события использования (например, какие экраны и уроки вы открываете), модель устройства, версии iOS и приложения, отчёты о сбоях и псевдонимный идентификатор установки. Если вы отказались, ничего не собирается; согласие можно отозвать в любой момент в Профиле.</li>
+<li><b>Покупки.</b> Оплату Hana Pro полностью проводит Apple. Мы не видим платёжных данных — только статус подписки и номер транзакции. Если вы согласились на аналитику, события покупки попадают и туда.</li>
+<li><b>Защита приложения.</b> Firebase App Check с Apple App Attest подтверждает, что запросы идут из настоящей копии приложения, и защищает сервис от злоупотреблений. Вас он не идентифицирует.</li>
+<li><b>Только на устройстве.</b> Напоминания о занятиях ставит сам iPhone, без сервера уведомлений. Счётчик бесплатных разговоров с ИИ хранится в связке ключей устройства, чтобы переустановка приложения его не обнуляла.</li>
+</ul>
+
+<h2>Правовые основания (GDPR)</h2>
+<ul>
+<li>Исполнение договора с вами: аккаунт, синхронизация прогресса, ИИ-репетитор, подписка.</li>
+<li>Ваше согласие: аналитика, отчёты о сбоях и данные о производительности.</li>
+<li>Законный интерес: безопасность, защита от злоупотреблений и честное распределение бесплатных разговоров.</li>
+</ul>
+
+<h2>Кто обрабатывает данные</h2>
+<p>Google (Firebase и Gemini) и Apple — наши поставщики услуг. Google может обрабатывать данные за пределами Европейской экономической зоны; такие передачи защищены стандартными договорными условиями Еврокомиссии. Мы не продаём ваши данные, не показываем рекламу и не отслеживаем вас в чужих приложениях и на сайтах.</p>
+
+<h2>Сколько мы храним данные</h2>
+<ul>
+<li>Аккаунт и прогресс — пока вы не удалите аккаунт.</li>
+<li>Данные аналитики — до 14 месяцев. Отчёты о сбоях — до 90 дней.</li>
+<li>Реплики разговора с репетитором мы не храним; Google может недолго хранить их для выявления злоупотреблений, как допускают его условия.</li>
+</ul>
+
+<h2>Ваши права</h2>
+<p>Вы можете получить, исправить, выгрузить или удалить свои данные, возразить против обработки и отозвать согласие. Удалить аккаунт и все его данные можно в приложении: <b>Профиль → Удалить аккаунт</b>. По остальным вопросам напишите нам. Вы также можете подать жалобу Уполномоченному по защите персональных данных Кипра или в надзорный орган своей страны.</p>
+
+<h2>Дети</h2>
+<p>Hana не предназначена для детей младше 13 лет, и мы сознательно не собираем их данные. Если вы считаете, что ребёнок передал нам данные, напишите нам, и мы их удалим.</p>
+
+<h2>Изменения</h2>
+<p>Мы обновляем эту страницу, когда меняется работа приложения с данными, и указываем новую дату вверху.</p>
+</section>
+
+<!-- ============================ SPANISH ============================ -->
+<section class="lang" id="es" lang="es">
+<h1>Hana — Política de privacidad</h1>
+<p class="muted">Actualizada el 15 de noviembre de 2026. Se aplica a la app Hana (antes KoreanCards) para iPhone.</p>
+
+<h2>Quiénes somos</h2>
+<p>Hana la desarrolla un desarrollador independiente con sede en Chipre, que figura como vendedor en la página del App Store. Es el responsable del tratamiento de los datos descritos a continuación. Contacto: <a href="mailto:gulchokhramedzhidova@gmail.com">gulchokhramedzhidova@gmail.com</a>.</p>
+
+<h2>Qué datos recogemos y para qué</h2>
+<ul>
+<li><b>Cuenta.</b> Tu correo electrónico y nombre, y el método de acceso que elijas (correo, Iniciar sesión con Apple o Google). Sirven para crear tu cuenta y conservar tu progreso entre dispositivos. Los gestiona Firebase Authentication (Google).</li>
+<li><b>Progreso de aprendizaje.</b> Palabras estudiadas, calendario de repaso, resultados de pruebas, XP, rachas, objetivo diario y ajustes. Se guardan en tu dispositivo y se sincronizan con Cloud Firestore (Google) en tu cuenta.</li>
+<li><b>Conversaciones con el tutor con IA.</b> Cuando hablas con el tutor, el texto de tus respuestas, la situación elegida y la lista de palabras que practicas se envían a Google Gemini a través de Firebase AI Logic para generar las respuestas del tutor. No se envían tu nombre ni tu correo. No guardamos las conversaciones en nuestros servidores. Google trata estos datos por encargo nuestro según sus condiciones para servicios de pago, que no permiten usarlos para entrenar los modelos de Google.</li>
+<li><b>Micrófono y voz.</b> El acceso al micrófono es opcional. Las grabaciones de pronunciación de las lecciones de lectura se quedan en tu dispositivo. Las respuestas por voz al tutor las convierte en texto el reconocimiento de voz de Apple, en el propio iPhone cuando es compatible; si no, Apple procesa el audio según su <a href="https://www.apple.com/legal/privacy/">Política de privacidad</a>. Al tutor solo llega el texto resultante.</li>
+<li><b>Analítica, informes de fallos y rendimiento (solo con tu consentimiento).</b> Si aceptas en el primer inicio, Firebase Analytics, Crashlytics y Performance Monitoring (Google) recogen eventos de uso (por ejemplo, qué pantallas y lecciones abres), modelo del dispositivo, versión de iOS y de la app, informes de fallos y un identificador seudónimo de la instalación. Si no aceptas, no se recoge nada, y puedes retirar el consentimiento en cualquier momento en Perfil.</li>
+<li><b>Compras.</b> Los pagos de Hana Pro los gestiona íntegramente Apple. Nunca vemos tus datos de pago; solo recibimos el estado de la suscripción y un identificador de transacción. Si aceptaste la analítica, los eventos de compra también se registran allí.</li>
+<li><b>Integridad de la app.</b> Firebase App Check con Apple App Attest confirma que las solicitudes vienen de una copia auténtica de la app para proteger el servicio contra abusos. No te identifica.</li>
+<li><b>Solo en el dispositivo.</b> Los recordatorios de estudio los programa tu iPhone, sin servidor de notificaciones. El contador de conversaciones gratuitas con IA se guarda en el llavero del dispositivo para que reinstalar la app no lo reinicie.</li>
+</ul>
+
+<h2>Bases jurídicas (RGPD)</h2>
+<ul>
+<li>Ejecución del contrato contigo: cuenta, sincronización del progreso, tutor con IA, suscripción.</li>
+<li>Tu consentimiento: analítica, informes de fallos y datos de rendimiento.</li>
+<li>Interés legítimo: seguridad, prevención de abusos y uso justo de las conversaciones gratuitas.</li>
+</ul>
+
+<h2>Quién trata los datos</h2>
+<p>Google (Firebase y Gemini) y Apple actúan como nuestros proveedores de servicios. Google puede tratar datos fuera del Espacio Económico Europeo; estas transferencias están protegidas por las Cláusulas Contractuales Tipo de la Comisión Europea. No vendemos tus datos, no mostramos anuncios ni te rastreamos en apps o sitios web de otras empresas.</p>
+
+<h2>Cuánto tiempo los conservamos</h2>
+<ul>
+<li>Cuenta y progreso: hasta que elimines tu cuenta.</li>
+<li>Datos de analítica: hasta 14 meses. Informes de fallos: hasta 90 días.</li>
+<li>Mensajes al tutor con IA: no los guardamos; Google puede conservarlos brevemente para detectar abusos, según sus condiciones.</li>
+</ul>
+
+<h2>Tus derechos</h2>
+<p>Puedes acceder a tus datos, corregirlos, exportarlos o eliminarlos, oponerte al tratamiento y retirar tu consentimiento. Elimina tu cuenta y todos sus datos en la app: <b>Perfil → Eliminar cuenta</b>. Para todo lo demás, escríbenos. También puedes reclamar ante el Comisionado de Protección de Datos Personales de Chipre o ante la autoridad de tu país.</p>
+
+<h2>Menores</h2>
+<p>Hana no está dirigida a menores de 13 años y no recogemos sus datos a sabiendas. Si crees que un menor nos ha facilitado datos, escríbenos y los eliminaremos.</p>
+
+<h2>Cambios</h2>
+<p>Actualizaremos esta página cuando cambie el tratamiento de datos de la app e indicaremos la nueva fecha arriba.</p>
+</section>
+</main>
 </body>
 </html>
